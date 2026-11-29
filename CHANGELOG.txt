@@ -1,0 +1,19 @@
+ROE-SETUP - Change Log
+======================
+
+2026-11-29
+----------
+1. Renamed the GitHub repository
+   - Old name: Chammu123/sample-commit
+   - New name: Chammu123/ROE-SETUP
+   - New URL:  https://github.com/Chammu123/ROE-SETUP
+   - Reason:   Match the renamed local workspace folder (ROE-SETUP).
+   - Local remote "origin" updated to https://github.com/Chammu123/ROE-SETUP.git
+   - Note: GitHub redirects the old name to the new one, unless a new repo
+     named "sample-commit" is created later.
+
+2. Updated trail.txt
+   - Old content: "Sample commit testing"
+   - New content: "ROE setup commit testing"
+   - Commit: 89e73d4 "Update trail.txt for ROE setup commit testing"
+   - Pushed to: main branch on GitHub
